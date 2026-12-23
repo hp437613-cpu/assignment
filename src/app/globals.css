@@ -1,0 +1,470 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* =================================
+   INVESTOXPERT INVESTMENT JOURNEY
+================================= */
+
+.invest-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 35px 55px;
+  background: #fff;
+  color: #10131b;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO */
+
+.invest-hero {
+  width: 100%;
+  min-height: 250px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #030912;
+  overflow: hidden;
+}
+
+.invest-hero-copy {
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+}
+
+.invest-eyebrow {
+  color: #e72f68;
+  font-size: 11px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  margin-bottom: 12px;
+}
+
+.invest-hero-copy h1 {
+  font-size: 32px;
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 8px 0 12px;
+}
+
+.invest-hero-description {
+  color: #c6c8ce;
+  font-size: 11px;
+  line-height: 1.8;
+  max-width: 330px;
+}
+
+.invest-hero-image {
+  position: relative;
+  min-height: 250px;
+}
+
+.invest-image {
+  object-fit: cover;
+  object-position: center;
+}
+
+/* INTRO */
+
+.invest-intro {
+  text-align: center;
+  max-width: 520px;
+  margin: 25px auto 30px;
+}
+
+.invest-intro h2 {
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.invest-intro p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #454545;
+}
+
+/* TIMELINE */
+
+.invest-timeline {
+  position: relative;
+  max-width: 850px;
+  margin: auto;
+}
+
+.invest-center-line {
+  position: absolute;
+  width: 1px;
+  background: #191919;
+  top: 10px;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.invest-row {
+  display: grid;
+  grid-template-columns: 1fr 50px 1fr;
+  align-items: center;
+  min-height: 190px;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.invest-photo {
+  position: relative;
+  height: 145px;
+  width: 100%;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.invest-row.left .invest-photo {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.invest-row.right .invest-photo {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.invest-dot {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  background: #111;
+  border-radius: 50%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* STEP INFORMATION */
+
+.invest-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 15px;
+  min-width: 0;
+}
+
+.invest-row.left .invest-info {
+  grid-column: 3;
+  grid-row: 1;
+  flex-direction: row-reverse;
+}
+
+.invest-row.right .invest-info {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.invest-step-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+
+.invest-number {
+  font-size: 24px;
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+.invest-text h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 2px 0 7px;
+}
+
+.invest-small-line {
+  width: 20px;
+  height: 1px;
+  background: #111;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.invest-text h4 {
+  font-size: 10px;
+  font-weight: 600;
+  margin: 0 0 7px;
+}
+
+.invest-text p {
+  font-size: 9px;
+  color: #454545;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* PINK ICON */
+
+.invest-icon {
+  flex-shrink: 0;
+  width: 65px;
+  height: 65px;
+  background: #f9dce6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d9235c;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .invest-page {
+    padding: 18px 25px 40px;
+  }
+
+  .invest-hero-copy {
+    padding: 25px;
+  }
+
+  .invest-hero-copy h1 {
+    font-size: 27px;
+  }
+
+  .invest-timeline {
+    max-width: 700px;
+  }
+
+  .invest-row {
+    grid-template-columns: 1fr 35px 1fr;
+  }
+
+  .invest-info {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .invest-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .invest-number {
+    font-size: 21px;
+  }
+
+  .invest-text h3 {
+    font-size: 13px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .invest-page {
+    padding: 12px 15px 35px;
+  }
+
+  .invest-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .invest-hero-copy {
+    padding: 30px 22px;
+  }
+
+  .invest-hero-copy h1 {
+    font-size: 29px;
+  }
+
+  .invest-hero-image {
+    min-height: 200px;
+  }
+
+  .invest-intro {
+    margin: 25px auto;
+    padding: 0 10px;
+  }
+
+  .invest-timeline {
+    padding-left: 22px;
+  }
+
+  .invest-center-line {
+    left: 5px;
+    top: 5px;
+    bottom: 20px;
+  }
+
+  .invest-row {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    position: relative;
+    margin-bottom: 30px;
+    gap: 12px;
+  }
+
+  .invest-dot {
+    left: -17px;
+    top: 20px;
+  }
+
+  .invest-photo {
+    width: 100%;
+    height: 190px;
+    order: 2;
+  }
+
+  .invest-info,
+  .invest-row.left .invest-info,
+  .invest-row.right .invest-info {
+    order: 1;
+    flex-direction: row;
+    padding: 0;
+    justify-content: space-between;
+  }
+
+  .invest-row.left .invest-photo,
+  .invest-row.right .invest-photo {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .invest-number {
+    font-size: 23px;
+  }
+
+  .invest-text h3 {
+    font-size: 15px;
+  }
+
+  .invest-text h4 {
+    font-size: 10px;
+  }
+
+  .invest-text p {
+    font-size: 10px;
+  }
+
+  .invest-icon {
+    width: 55px;
+    height: 55px;
+  }
+}
+
+
+/* =========================================
+   SITE-WIDE RESPONSIVE SAFETY RULES
+   These rules complement the breakpoints in
+   the individual homepage components.
+========================================= */
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+.site-main {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+video,
+svg {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .site-main > section {
+    max-width: 100%;
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  .heroText h1 {
+    font-size: 58px !important;
+    letter-spacing: -2px !important;
+  }
+
+  .heroSubtitle {
+    font-size: 11px !important;
+  }
+
+  .heroText h2 {
+    font-size: 18px !important;
+  }
+
+  .heroText p {
+    font-size: 12px !important;
+  }
+
+  .searchForm {
+    padding: 15px !important;
+  }
+
+  .browseButton {
+    min-width: 0 !important;
+  }
+
+  .invest-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
